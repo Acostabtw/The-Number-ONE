@@ -1,0 +1,23 @@
+{
+  "name": "The Number One Maturín",
+  "short_name": "TNO Maturín",
+  "description": "Smartphones, audio, carga rápida y línea blanca en Maturín y Punta de Mata.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070c11",
+  "theme_color": "#5ec8f2",
+  "icons": [
+    {
+      "src": "assets/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
